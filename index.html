@@ -595,35 +595,34 @@
     font-family:var(--font-body);
     font-size:14px;
     background-color:var(--bg);
-    background-image:
-      radial-gradient(var(--grid-dot) 1px, transparent 1.3px),
-      var(--bg-gradient);
-    background-size:22px 22px, auto;
+    background-image:var(--bg-gradient);
     padding:0 18px calc(var(--bar-h) + 34px);
     -webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:1260px;}
+  .wrap{max-width:1400px;}
   button, input, select, textarea{font-family:var(--font-body);}
 
   /* ---------------- cabeçalho ---------------- */
   header.topo{
-    display:flex;align-items:flex-end;justify-content:space-between;gap:18px 28px;
-    padding:28px 2px 18px;margin:0 0 6px;border-bottom:none;flex-wrap:wrap;
+    display:flex;align-items:center;justify-content:space-between;gap:12px 24px;
+    padding:18px 2px 14px;margin:0 0 4px;border-bottom:none;flex-wrap:wrap;
   }
-  .marca{display:flex;gap:15px;align-items:center;min-width:0;}
+  .marca{min-width:0;}
   .topo h1{
-    font-family:var(--font-body);font-weight:750;font-size:27px;line-height:1.12;
-    letter-spacing:-.6px;color:var(--text);margin:0;
+    font-family:var(--font-body);font-weight:750;font-size:22px;line-height:1.2;
+    letter-spacing:-.5px;color:var(--text);margin:0;
   }
   .topo h1 em{font-style:normal;color:var(--accent);}
-  .topo .sub{margin:6px 0 0;font-size:12.5px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+  .topo .sub{margin:3px 0 0;font-size:12px;color:var(--muted);}
   .versao{
     font-family:var(--font-body);font-size:10.5px;font-weight:600;letter-spacing:.1px;
     padding:2px 8px;border-radius:99px;border:1px solid var(--border-strong);
     color:var(--muted);background:var(--card);
   }
-  .topo .autor{margin:3px 0 0;font-size:11.5px;color:var(--faint);}
-  .topo-dir{display:flex;flex-direction:column;align-items:flex-end;gap:10px;}
+  .topo .autor{display:block;margin-top:1px;font-size:11.5px;color:var(--faint);}
+  .topo .sub .versao{display:inline-block;margin-left:6px;vertical-align:1px;letter-spacing:0;}
+  .topo-dir{display:flex;align-items:center;gap:10px;}
+  .topo-dir .relogio{display:none;}
   .relogio{display:flex;align-items:baseline;gap:9px;color:var(--faint);font-size:10.5px;letter-spacing:.9px;text-transform:uppercase;font-weight:600;}
   .relogio b{font-size:24px;font-weight:600;color:var(--text);letter-spacing:.4px;font-variant-numeric:tabular-nums;text-transform:none;}
   .acoes{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;}
@@ -661,19 +660,19 @@
     background:var(--glass);
     -webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25);
     border:1px solid var(--border);border-radius:14px;
-    padding:10px 16px;margin:0 0 18px;
+    padding:7px 14px;margin:0 0 16px;
     box-shadow:0 14px 34px -22px rgba(16,32,48,.55), 0 1px 2px rgba(16,32,48,.05);
   }
   .br-item{flex:1 1 0;min-width:0;padding:1px 16px;}
   .br-item:first-child{padding-left:2px;}
-  .br-rot{font-size:10px;letter-spacing:1.1px;text-transform:uppercase;color:var(--faint);font-weight:700;margin-bottom:2px;}
-  .br-val{font-size:19px;font-weight:650;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .br-rot{font-size:9.5px;letter-spacing:1.1px;text-transform:uppercase;color:var(--faint);font-weight:700;margin-bottom:1px;}
+  .br-val{font-size:17px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   .br-meta{
     flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:1px;
     padding-left:16px;border-left:1px solid var(--border);
     font-size:11px;color:var(--faint);white-space:nowrap;
   }
-  .br-meta #relogioFixo{font-size:15px;font-weight:650;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.3px;}
+  .br-meta #relogioFixo{font-size:16px;font-weight:650;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.3px;}
   #indicadorSalvo{transition:opacity .4s;}
 
   /* ---------------- grade principal ---------------- */
@@ -691,12 +690,12 @@
   .tipo-cab .tipo-dica{font-size:11.5px;color:var(--faint);}
   #barraFixaTipoNota{position:static;background:transparent;border:none;box-shadow:none !important;padding:0;margin:0 0 4px;}
   #segTipoNota{
-    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:4px;
+    display:flex;gap:4px;padding:4px;
     border-radius:13px;background:var(--card-2);border:1px solid var(--border);overflow:visible;
   }
   #segTipoNota button{
-    border:none !important;border-radius:10px;min-height:48px;padding:6px 6px;
-    font-size:12.5px;font-weight:600;line-height:1.2;color:var(--muted);background:transparent;
+    flex:1 1 auto;border:none !important;border-radius:10px;min-height:44px;padding:6px 7px;
+    font-size:12px;font-weight:600;line-height:1.2;color:var(--muted);background:transparent;
     transition:background-color .18s ease,color .18s ease,box-shadow .18s ease;
   }
   #segTipoNota button:hover{background:var(--card);color:var(--accent-dark);}
@@ -791,9 +790,7 @@
   #outputContainer:empty::before, .saida-vazia{
     content:"O texto pronto aparecerá aqui após clicar em \201CGerar nota\201D.";
     display:block;padding:34px 22px;text-align:center;font-size:13px;color:var(--faint);
-    border:1.5px dashed var(--border-strong);border-radius:14px;background:
-      repeating-linear-gradient(transparent 0 27px, var(--paper-line) 27px 28px);
-    background-color:var(--paper);
+    border:1.5px dashed var(--border-strong);border-radius:14px;background:var(--card-2);
   }
   .output-wrap{margin-bottom:22px;}
   .output-title{font-size:10.5px;letter-spacing:1.3px;color:var(--muted);margin:0 0 7px;display:flex;align-items:center;gap:8px;}
@@ -801,9 +798,8 @@
   .output-block{
     position:relative;
     background-color:var(--paper);
-    background-image:linear-gradient(90deg, transparent 17px, var(--margin-line) 17px, var(--margin-line) 18px, transparent 18px);
-    border:1px solid var(--paper-line);border-radius:6px 6px 12px 12px;
-    padding:16px 18px 16px 30px;
+    border:1px solid var(--paper-line);border-radius:12px;
+    padding:16px 18px;
     font-size:13px;line-height:1.62;color:var(--text);
     box-shadow:0 1px 0 var(--paper-line), 0 16px 28px -22px rgba(70,50,20,.55);
   }
@@ -828,11 +824,11 @@
   /* ---------------- barra de ações fixa ---------------- */
   .barra-acoes{
     position:fixed;left:0;right:0;bottom:0;z-index:80;pointer-events:none;
-    padding:0 18px calc(12px + env(safe-area-inset-bottom));
+    padding:0 18px calc(10px + env(safe-area-inset-bottom));
   }
   .ba-inner{
-    pointer-events:auto;max-width:1260px;margin:0 auto;
-    display:flex;align-items:center;gap:16px;padding:9px 9px 9px 18px;border-radius:18px;
+    pointer-events:auto;max-width:1400px;margin:0 auto;
+    display:flex;align-items:center;gap:16px;padding:7px 7px 7px 16px;border-radius:16px;
     background:var(--glass);
     -webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);
     border:1px solid var(--border);
@@ -856,7 +852,7 @@
   }
   .ba-atalhos kbd{background:var(--card-2);border-color:var(--border);color:var(--muted);}
   #gerarBtn, #copyTudoBtn{
-    width:auto;margin:0;height:50px;padding:0 20px;border-radius:13px;font-size:14.5px;font-weight:650;letter-spacing:.1px;gap:10px;
+    width:auto;margin:0;height:46px;padding:0 20px;border-radius:12px;font-size:14.5px;font-weight:650;letter-spacing:.1px;gap:10px;
   }
   #gerarBtn{box-shadow:0 10px 22px -10px rgba(15,116,144,.75);}
   #copyTudoBtn{background:var(--ok);box-shadow:0 10px 22px -10px rgba(24,134,71,.7);}
@@ -918,10 +914,9 @@
   .gaveta-rodape{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 20px 18px;border-top:1px solid var(--border);font-size:11.5px;color:var(--faint);}
 
   @media (max-width:1180px){
-    .topo-dir{flex-direction:row-reverse;width:100%;justify-content:space-between;align-items:center;}
+    .topo-dir{width:100%;}
+    .acoes{justify-content:flex-start;}
     .ba-atalhos{display:none;}
-    .relogio{font-size:0;gap:0;}
-    .relogio b{font-size:22px;}
   }
   /* ---------------- celular ---------------- */
   @media (max-width:960px){
@@ -938,10 +933,10 @@
     :root{--bar-h:118px;}
     body{padding:0 10px calc(var(--bar-h) + 26px);}
     header.topo{padding:18px 2px 12px;gap:12px;}
-    .topo h1{font-size:22px;}
+    .topo h1{font-size:20px;}
     .topo .autor{display:none;}
     .topo-dir{flex-direction:row;align-items:center;justify-content:space-between;width:100%;gap:8px;}
-    .relogio{font-size:0;gap:0;}
+    .topo-dir .relogio{display:flex;font-size:0;gap:0;}
     .relogio b{font-size:20px;}
     .acoes{flex-wrap:nowrap;}
     .tb-btn{height:40px;padding:0 12px;}
@@ -949,13 +944,13 @@
     #desfazerLimparBtn{font-size:12px;}
     .tipo-cab .tipo-dica{display:none;}
     .st-rot{white-space:nowrap;}
-    #barraResumo{top:6px;padding:8px 10px;flex-wrap:wrap;row-gap:6px;}
+    #barraResumo{position:static;padding:8px 10px;flex-wrap:wrap;row-gap:6px;}
     .br-item{flex:1 1 30%;padding:1px 8px;}
     .br-item:nth-child(4){border-left:none;padding-left:2px;}
     .br-val{font-size:15px;}
     .br-meta{display:none;}
     .panel{padding:16px 14px 18px;}
-    #segTipoNota{grid-template-columns:repeat(6,minmax(0,1fr));}
+    #segTipoNota{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));}
     #segTipoNota button{grid-column:span 2;min-height:46px;font-size:12.5px;}
     #segTipoNota button:nth-child(4), #segTipoNota button:nth-child(5){grid-column:span 3;}
     .ba-inner{flex-direction:column;align-items:stretch;gap:8px;padding:9px;border-radius:16px;}
@@ -964,7 +959,7 @@
     .st-chip{flex:none;}
     .ba-atalhos{display:none;}
     .ba-botoes{width:100%;}
-    #gerarBtn, #copyTudoBtn{flex:1;height:50px;padding:0 12px;}
+    #gerarBtn, #copyTudoBtn{flex:1;height:46px;padding:0 12px;}
     #gerarBtn kbd{display:none;}
     .gaveta{top:auto;left:8px;right:8px;bottom:8px;width:auto;max-height:86vh;border-radius:20px;}
     @keyframes gavetaIn{from{transform:translateY(24px);opacity:0;}to{transform:none;opacity:1;}}
@@ -982,6 +977,8 @@
 
   #termoAceite, #toast{font-family:var(--font-body) !important;}
 
+  #carregarLeitoBtn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px;min-height:30px;padding:4px 8px;}
+
   .aviso-pend{margin:0 0 16px;padding:10px 13px;border-radius:12px;background:var(--danger-soft);border:1px solid var(--danger);color:var(--danger);font-size:12.5px;line-height:1.45;}
   .aviso-pend[hidden]{display:none;}
   .aviso-pend b{color:inherit;}
@@ -993,24 +990,58 @@
 <body>
 <!-- ═══ TERMO DE CIÊNCIA E RESPONSABILIDADE — exibido a cada acesso ═══ -->
 <style>
-  #termoAceite{position:fixed;inset:0;z-index:2147483600;background:rgba(16,32,48,.72);display:flex;align-items:center;justify-content:center;padding:16px;overflow-y:auto;font-family:"Segoe UI",system-ui,Arial,sans-serif;}
-  #termoAceite .termo-card{background:#fff;color:#1b2733;width:100%;max-width:620px;max-height:calc(100vh - 32px);overflow-y:auto;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.35);padding:24px 24px 20px;border-top:5px solid #0b5a70;}
-  #termoAceite h2{margin:0 0 4px;font-size:18px;color:#0b5a70;letter-spacing:.2px;}
-  #termoAceite .termo-sub{margin:0 0 14px;font-size:12px;color:#5b6b78;}
-  #termoAceite p,#termoAceite li{font-size:13.5px;line-height:1.55;text-align:justify;}
-  #termoAceite ol{padding-left:20px;margin:8px 0 14px;}
-  #termoAceite li{margin-bottom:6px;}
-  #termoAceite .termo-check{display:flex;gap:9px;align-items:flex-start;background:#eef6f8;border:1px solid #c9dfe6;border-radius:6px;padding:10px 12px;font-size:13.5px;font-weight:600;cursor:pointer;}
-  #termoAceite .termo-check input{width:18px;height:18px;margin:1px 0 0;flex:0 0 auto;cursor:pointer;}
-  #termoAceite button{width:100%;margin-top:14px;padding:12px;font-size:15px;font-weight:700;color:#fff;background:#0f7490;border:0;border-radius:6px;cursor:pointer;}
-  #termoAceite button:disabled{background:#9fb6be;cursor:not-allowed;}
-  #termoAceite .termo-rodape{margin:10px 0 0;font-size:11.5px;color:#5b6b78;text-align:center;}
+  #termoAceite{position:fixed;inset:0;z-index:2147483600;display:flex;align-items:center;justify-content:center;padding:16px;
+    background:rgba(10,22,32,.58);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font-family:var(--font-body);}
+  #termoAceite .termo-card{width:100%;max-width:780px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);
+    display:flex;flex-direction:column;overflow:hidden;background:var(--card);color:var(--text);
+    border:1px solid var(--border);border-radius:18px;box-shadow:0 34px 80px -24px rgba(0,0,0,.55);animation:termoEntra .28s cubic-bezier(.2,.7,.3,1);}
+  @keyframes termoEntra{from{transform:translateY(10px) scale(.985);opacity:0}to{transform:none;opacity:1}}
+  #termoAceite .termo-cab{flex:none;padding:20px 28px 14px;border-bottom:1px solid var(--border);}
+  #termoAceite h2{margin:0;font-size:18px;font-weight:750;letter-spacing:-.3px;color:var(--text);text-transform:none;border:0;padding:0;}
+  #termoAceite .termo-sub{margin:4px 0 0;font-size:12.5px;color:var(--muted);}
+  #termoAceite .termo-corpo{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 28px 8px;}
+  #termoAceite p,#termoAceite li{font-size:13.5px;line-height:1.55;text-align:left;color:var(--text);}
+  #termoAceite .termo-corpo p{margin:0 0 10px;}
+  #termoAceite ol{list-style:none;counter-reset:termo;padding:0;margin:4px 0 6px;}
+  #termoAceite li{counter-increment:termo;position:relative;padding-left:32px;margin:0 0 9px;}
+  #termoAceite li::before{content:counter(termo);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;
+    display:grid;place-items:center;font-size:11px;font-weight:700;color:var(--accent-dark);background:var(--accent-soft);}
+  #termoAceite .termo-pe{flex:none;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 28px 16px;
+    border-top:1px solid var(--border);background:var(--card-2);}
+  #termoAceite .termo-check{flex:1 1 320px;display:flex;gap:11px;align-items:center;margin:0;padding:11px 14px;border-radius:12px;
+    background:var(--card);border:1.5px solid var(--border-strong);font-size:13.5px;font-weight:650;color:var(--text);cursor:pointer;
+    transition:border-color .15s ease,background-color .15s ease;}
+  #termoAceite .termo-check:hover{border-color:var(--accent);}
+  #termoAceite .termo-check input{width:20px;height:20px;margin:0;flex:0 0 auto;cursor:pointer;accent-color:var(--accent);}
+  #termoAceite .termo-check.marcado{border-color:var(--accent);background:var(--accent-soft);}
+  #termoAceite .termo-check.chamar{border-color:var(--amber-border);background:var(--amber-soft);animation:balanca .28s ease 2;}
+  #termoAceite #termoBtn{flex:0 0 auto;width:auto;margin:0;height:48px;padding:0 24px;border:0;border-radius:12px;
+    font:700 14.5px/1 var(--font-body);color:#fff;background:var(--accent);cursor:pointer;
+    box-shadow:0 10px 22px -12px rgba(15,116,144,.8);transition:background-color .15s ease,transform .1s ease;}
+  #termoAceite #termoBtn:hover{background:var(--accent-dark);}
+  #termoAceite #termoBtn:active{transform:scale(.98);}
+  #termoAceite #termoBtn[aria-disabled="true"]{background:var(--border-strong);color:var(--muted);box-shadow:none;}
+  body.dark #termoAceite #termoBtn:not([aria-disabled="true"]){color:#0e1418;}
+  #termoAceite .termo-rodape{flex-basis:100%;margin:0;font-size:11.5px;color:var(--faint);text-align:left;}
+  @media (max-width:640px){
+    #termoAceite{padding:8px;}
+    #termoAceite .termo-card{max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);border-radius:16px;}
+    #termoAceite .termo-cab{padding:16px 18px 12px;}
+    #termoAceite .termo-corpo{padding:14px 18px 8px;}
+    #termoAceite .termo-pe{padding:12px 14px calc(14px + env(safe-area-inset-bottom));gap:10px;}
+    #termoAceite .termo-check{flex-basis:100%;}
+    #termoAceite #termoBtn{flex:1 1 100%;}
+    #termoAceite .termo-rodape{text-align:center;}
+  }
   @media print{#termoAceite{display:none!important}}
 </style>
 <div id="termoAceite" role="dialog" aria-modal="true" aria-labelledby="termoTitulo">
   <div class="termo-card">
+    <div class="termo-cab">
     <h2 id="termoTitulo">Termo de Ciência e Responsabilidade de Uso</h2>
     <p class="termo-sub">Leitura e aceite obrigatórios a cada acesso.</p>
+    </div>
+    <div class="termo-corpo">
     <p>Esta ferramenta é um recurso auxiliar, de caráter não oficial, destinado exclusivamente a apoiar a redação de registros nutricionais a partir dos dados informados pelo próprio usuário. Não substitui a avaliação nutricional, o julgamento clínico nem os protocolos e normas da instituição.</p>
     <p>Ao prosseguir, declaro que:</p>
     <ol>
@@ -1020,9 +1051,12 @@
       <li>Isento o desenvolvedor desta ferramenta de responsabilidade por erros, omissões ou inadequações decorrentes de dados incorretos, de falhas da ferramenta ou da ausência de conferência do texto antes do registro em prontuário.</li>
       <li>Utilizarei a ferramenta em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e com as normas da instituição, sem compartilhar dados de pacientes.</li>
     </ol>
-    <label class="termo-check"><input type="checkbox" id="termoCheck"> Li, compreendi e concordo com os termos acima.</label>
-    <button type="button" id="termoBtn" disabled>Aceitar e acessar a ferramenta</button>
+    </div>
+    <div class="termo-pe">
+    <label class="termo-check" id="termoCheckRot"><input type="checkbox" id="termoCheck"> Li, compreendi e concordo com os termos acima.</label>
+    <button type="button" id="termoBtn" aria-disabled="true">Aceitar e acessar a ferramenta</button>
     <p class="termo-rodape">Sem o aceite, a ferramenta permanece bloqueada.</p>
+    </div>
   </div>
 </div>
 <script>
@@ -1037,17 +1071,34 @@
     });
     document.documentElement.style.overflow = sim ? 'hidden' : '';
   }
+  var rot = document.getElementById('termoCheckRot');
+  function marcarBt(){
+    bt.setAttribute('aria-disabled', ck.checked ? 'false' : 'true');
+    rot.classList.toggle('marcado', ck.checked);
+    if(ck.checked) rot.classList.remove('chamar');
+  }
+  function aceitar(){
+    if(!ck.checked){
+      /* sem a caixa marcada: destaca a caixa em vez de não fazer nada */
+      rot.classList.remove('chamar'); void rot.offsetWidth; rot.classList.add('chamar');
+      try{ ck.focus(); }catch(_){}
+      return;
+    }
+    ov.style.display = 'none';
+    bloquear(false);
+  }
   function abrir(){
-    ck.checked = false; bt.disabled = true;
+    ck.checked = false; marcarBt();
+    var corpo = ov.querySelector('.termo-corpo'); if(corpo) corpo.scrollTop = 0;
     ov.style.display = 'flex';
     bloquear(true);
     setTimeout(function(){ try{ ck.focus(); }catch(_){} }, 50);
   }
-  ck.addEventListener('change', function(){ bt.disabled = !ck.checked; });
-  bt.addEventListener('click', function(){
-    if(!ck.checked) return;
-    ov.style.display = 'none';
-    bloquear(false);
+  ck.addEventListener('change', marcarBt);
+  bt.addEventListener('click', aceitar);
+  /* Enter aceita quando a caixa já está marcada */
+  ov.addEventListener('keydown', function(e){
+    if(e.key === 'Enter' && ck.checked){ e.preventDefault(); aceitar(); }
   });
   /* Os demais elementos só existem depois do carregamento: bloqueia de novo nessa hora */
   document.addEventListener('DOMContentLoaded', function(){ if(ov.style.display !== 'none') bloquear(true); });
@@ -1061,11 +1112,8 @@
 
   <header class="topo">
     <div class="marca">
-      <div>
-        <h1>Gerador de Evolução <em>Nutricional</em></h1>
-        <p class="sub">Apoio ao registro em prontuário <span class="versao" id="versaoApp" title="Versão desta ferramenta">v6.0 · dezembro/2026</span></p>
-        <p class="autor">Desenvolvido por Airton Brendon — Nutricionista, CRN4 22102218</p>
-      </div>
+      <h1>Gerador de Evolução <em>Nutricional</em></h1>
+      <p class="sub">Apoio ao registro em prontuário <span class="versao" id="versaoApp" title="Versão desta ferramenta">v6.0 · dezembro/2026</span><span class="autor">Desenvolvido por Airton Brendon — Nutricionista, CRN4 22102218</span></p>
     </div>
     <div class="topo-dir">
       <div class="relogio">Horário do sistema <b id="liveClock">--:--</b></div>
